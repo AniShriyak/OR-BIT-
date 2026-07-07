@@ -215,6 +215,3 @@ Part of **Space Week 2026**
 
 ---
 
-# 📜 License
-
-This project is intended for educational and research purposes.
